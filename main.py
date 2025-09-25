@@ -3,8 +3,9 @@ from pydantic import BaseModel
 import argostranslate.package
 import argostranslate.translate
 import os
-
-app = FastAPI(title="Translation API", version="1.0")
+from dotenv import load_dotenv
+load_dotenv()
+app = FastAPI(title="Translation API", version="1.0", docs_url=None, redoc_url=None, openapi_url=None)
 
 # ----------------------
 # Конфиг: ключ API
